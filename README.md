@@ -8,7 +8,7 @@ This project demonstrates RabbitMQ queue management using the RabbitMQ Managemen
 ![alt text](image.png)
 ### Screenshot 1: Queue Overview (2iteQueue)
 
-![Queue Overview](./screenshots/1-queue-overview.png)
+![alt text](image-1.png)
 
 Shows the main queue statistics and metrics:
 
@@ -32,7 +32,7 @@ Shows the main queue statistics and metrics:
 
 ### Screenshot 2: Getting Messages from Queue
 
-![Get Messages](./screenshots/2-get-messages.png)
+![alt text](image-2.png)
 
 Demonstrates retrieving a message from the 2iteQueue:
 
